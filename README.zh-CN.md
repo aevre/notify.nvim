@@ -6,7 +6,7 @@
 
 ## 环境要求
 
-- Neovim 0.10 或更新版本。
+- Neovim 0.13 或更新版本。
 - [win.nvim](https://github.com/aevre/win.nvim)。
 - [animate.nvim](https://github.com/aevre/animate.nvim)。
 

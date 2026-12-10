@@ -6,7 +6,7 @@ A small standalone notification UI and event bus for Neovim. It replaces `vim.no
 
 ## Requirements
 
-- Neovim 0.10 or newer.
+- Neovim 0.13 or newer.
 - [win.nvim](https://github.com/aevre/win.nvim).
 - [animate.nvim](https://github.com/aevre/animate.nvim).
 
