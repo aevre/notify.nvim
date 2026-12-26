@@ -389,6 +389,7 @@ local terminal = require("win")({
 	width = 20,
 	height = 5,
 	zindex = 50,
+	backdrop = true,
 	bo = { filetype = "core_terminal" },
 })
 check(terminal.backdrop and terminal.backdrop:valid(), "opaque terminal float creates a backdrop")
